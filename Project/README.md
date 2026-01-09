@@ -178,23 +178,23 @@ See the [Jupyte Notebook](url) for further code
 
 ## Results
 
-![Colour map of merits in Sweden 2023.](figures/map_of_merits_2023.png)
+![Colour map of merits in Sweden 2023.](figures/map_of_merits_2023.png) \
 **Figure 1:** Map of Swedish municipalities coloured by every municipality’s mean merit score in ninth grade (2023).
 
 
-![Top 10 and bottom 10 municipalities by merit score.](figures/TopBottom10.png)
+![Top 10 and bottom 10 municipalities by merit score.](figures/TopBottom10.png) \
 **Figure 2:** Barplot of the top 10 and bottom 10 municipalities by mean merit score. Each bar includes the share of adults having a higher education in their respective municipality.
 
 
-![Average merit score vs adults with higher education](figures/regression_all_municipality.png)
+![Average merit score vs adults with higher education](figures/regression_all_municipality.png) \
 **Figure 3:** Scatterplot and regression line of the average merit score for each municipality against the share of adults aged 40-59 with a higher education.
 
 
-![Grouped average merit score vs adults with higher education](figures/regression_municipality_size.png)
+![Grouped average merit score vs adults with higher education](figures/regression_municipality_size.png) \
 **Figure 4:** Scatterplot and regression line of the average merit score for each municipality against the share of adults aged 40-59 with a higher education. Each plot has been grouped into the category "Small", "Medium" and "Large".
 
 
-![Average merit score in quintiles](figures/merit_quintiles.png)
+![Average merit score in quintiles](figures/merit_quintiles.png) \
 **Figure 5:** The quintiles of the average merit scores, with bars including the average share of adults aged 40–59 with higher education.
 
 

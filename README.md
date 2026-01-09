@@ -7,6 +7,7 @@ The Jupyter Notebook for the full analysis is found under [MattiasJohanssons-pro
 ## Audience
 This project is intended for bachelor students and others interested in educational statistics and socioeconomic factors affecting school performance in Sweden.
 
+## How to run
 To reproduce this repository, python 3.11.4 is needed along with the packages listed in the file `requirements.txt`.
 
 Clone the repository by running the following command in a terminal in VS Code:

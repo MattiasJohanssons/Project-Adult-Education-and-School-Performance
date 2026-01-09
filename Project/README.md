@@ -199,7 +199,7 @@ See the [Jupyte Notebook](url) for further code
 
 
 [Cleaned and merged dataframe](data/df_final.csv) \
-**Table 1:** The final dataframe, cleaned and merged. \
+**Table 1:** The final dataframe, cleaned and merged.
 
 Figure 1 shows an overview of how the average merit scores across Sweden differ, where we can see higher merit scores closer to larger cities such as Stockholm, Gothenburg and Malmö.
 

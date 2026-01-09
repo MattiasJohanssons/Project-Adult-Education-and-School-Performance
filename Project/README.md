@@ -1,6 +1,6 @@
 # Mattias Johansson - Project in Statistical Data Processing
 
-##git Adult Education and School Performance in Swedish Municipalities
+# Adult Education and School Performance in Swedish Municipalities
 
 ## Introduction
 As Sweden is supposed to be an egalitarian society, different school results among the regions raise questions about equal opportunities. This project investigates whether the socioeconomic differences between municipalities in Sweden are related to school grades for ninth grade students. In particular, it analyses the relationship between the mean merit values and the share of adults of ages 40-59 with a higher education in each municipality. The age range 40-59 is chosen to capture adults who are most likely to have children who are currently in the ninth grade.

@@ -198,8 +198,8 @@ See the [Jupyte Notebook](url) for further code
 **Figure 5:** The quintiles of the average merit scores, with bars including the average share of adults aged 40–59 with higher education.
 
 
-[Cleaned and merged dataframe](data/df_final.csv)
-**Table 1:** The final dataframe, cleaned and merged.
+[Cleaned and merged dataframe](data/df_final.csv) \
+**Table 1:** The final dataframe, cleaned and merged. \
 
 Figure 1 shows an overview of how the average merit scores across Sweden differ, where we can see higher merit scores closer to larger cities such as Stockholm, Gothenburg and Malmö.
 

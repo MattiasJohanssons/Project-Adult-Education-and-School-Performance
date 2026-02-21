@@ -1,8 +1,8 @@
 # Mattias Johansson - Project: Adult Education and School Performance in Swedish Municipalities
 
-This repository contains my project for the course Statistical Data Processing. \
-The Project's README.md is found under [MattiasJohanssons-project/Project](https://github.com/su-mt4007/MattiasJohanssons-project/blob/main/Project/README.md) \
-The Jupyter Notebook for the full analysis is found under [MattiasJohanssons-project/Project](https://github.com/su-mt4007/MattiasJohanssons-project/blob/main/Project/Project.ipynb)
+This project was developed as part of a statistical computing course. \
+The Project's README.md is found under [Project-Adult-Education-and-School-Performance/Project](https://github.com/MattiasJohanssons/Project-Adult-Education-and-School-Performance/blob/main/Project/README.md) \
+The Jupyter Notebook for the full analysis is found under [Project-Adult-Education-and-School-Performance/Project](https://github.com/MattiasJohanssons/Project-Adult-Education-and-School-Performance/blob/main/Project/Project.ipynb)
 
 ## Audience
 This project is intended for bachelor students in Statistical Data Processing and others interested in educational statistics and socioeconomic factors affecting school performance in Sweden.
